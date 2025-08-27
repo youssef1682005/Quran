@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>القارئ إسلام صبحي</title>
+    <link rel="stylesheet" href="https://cdn.plyr.io/3.7.8/plyr.css" />
+    <link rel="stylesheet" href="Stylem.css" />
+  </head>
+  <body>
+    <div class="header">
+      <img src="./img/اسلام صبحي.jpg" alt="إسلام صبحي" />
+      <div class="header-info">
+        <h1>القارئ إسلام صبحي</h1>
+        <p>قارئ قرآن كريم يتميز بصوت عذب وخاشع يجذب القلوب لتدبر آيات الله.</p>
+      </div>
+    </div>
+
+    <div class="cards">
+      <div
+        class="card"
+        onclick="playAudio('https://ia801406.us.archive.org/12/items/002_20221103_202211/015.mp3','سورة الحجر')"
+      >
+        <h3>سورة الحجر</h3>
+        <p>مدة: 16:19 دقيقة</p>
+      </div>
+
+      <div
+        class="card"
+        onclick="playAudio('Quran/eslamsobhy/002.mp3','سورة النحل')"
+      >
+        <h3>سورة النحل</h3>
+        <p>مدة: 37:38 دقيقة</p>
+      </div>
+
+      <div
+        class="card"
+        onclick="playAudio('https://ia801406.us.archive.org/12/items/002_20221103_202211/017.mp3','سورة الإسراء')"
+      >
+        <h3>سورة الإسراء</h3>
+        <p>مدة: 34:01 دقيقة</p>
+      </div>
+
+      <div
+        class="card"
+        onclick="playAudio('https://ia801406.us.archive.org/12/items/002_20221103_202211/018.mp3','سورة الكهف')"
+      >
+        <h3>سورة الكهف</h3>
+        <p>مدة: 31:49 دقيقة</p>
+      </div>
+
+      <div
+        class="card"
+        onclick="playAudio('https://ia801406.us.archive.org/12/items/002_20221103_202211/019.mp3','سورة مريم')"
+      >
+        <h3>سورة مريم</h3>
+        <p>مدة: 18:19 دقيقة</p>
+      </div>
+
+      <div
+        class="card"
+        onclick="playAudio('https://ia801406.us.archive.org/12/items/002_20221103_202211/020.mp3','سورة طه')"
+      >
+        <h3>سورة طه</h3>
+        <p>مدة: 35:36 دقيقة</p>
+      </div>
+
+      <div
+        class="card"
+        onclick="playAudio('https://ia801406.us.archive.org/12/items/002_20221103_202211/021.mp3','سورة الأنبياء')"
+      >
+        <h3>سورة الأنبياء</h3>
+        <p>مدة: 23:57 دقيقة</p>
+      </div>
+    </div>
+
+    <div class="player-container">
+      <audio id="quranPlayer" class="plyr" controls></audio>
+    </div>
+    <script src="https://cdn.plyr.io/3.7.8/plyr.polyfilled.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>

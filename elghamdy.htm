@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>الشيخ سعد الغامدي</title>
+    <link rel="stylesheet" href="https://cdn.plyr.io/3.7.8/plyr.css" />
+    <link rel="stylesheet" href="Stylem.css" />
+  </head>
+  <body>
+    <div class="header">
+      <img src="./img/saad-al-ghamdi-profile.png" alt="سعد الغامدي" />
+      <div class="header-info">
+        <h1>الشيخ سعد الغامدي</h1>
+        <p>
+          قارئ سعودي متميز بصوته الخاشع العذب وأحد أشهر أئمة المسجد النبوي
+          الشريف.
+        </p>
+      </div>
+    </div>
+
+    <div class="cards">
+      <div
+        class="card"
+        onclick="playAudio('https://server7.mp3quran.net/s_gmd/036.mp3','سورة يس')"
+      >
+        <h3>سورة يس</h3>
+        <p>مدة: 13:09 دقيقة</p>
+      </div>
+
+      <div
+        class="card"
+        onclick="playAudio('https://server7.mp3quran.net/s_gmd/037.mp3','سورة الصافات')"
+      >
+        <h3>سورة الصافات</h3>
+        <p>مدة: 17:49 دقيقة</p>
+      </div>
+
+      <div
+        class="card"
+        onclick="playAudio('https://server7.mp3quran.net/s_gmd/038.mp3','سورة ص')"
+      >
+        <h3>سورة ص</h3>
+        <p>مدة: 14:46 دقيقة</p>
+      </div>
+
+      <div
+        class="card"
+        onclick="playAudio('https://server7.mp3quran.net/s_gmd/039.mp3','سورة الزمر')"
+      >
+        <h3>سورة الزمر</h3>
+        <p>مدة: 23:37 دقيقة</p>
+      </div>
+
+      <div
+        class="card"
+        onclick="playAudio('https://server7.mp3quran.net/s_gmd/040.mp3','سورة غافر')"
+      >
+        <h3>سورة غافر</h3>
+        <p>مدة: 22:20 دقيقة</p>
+      </div>
+
+      <div
+        class="card"
+        onclick="playAudio('https://server7.mp3quran.net/s_gmd/041.mp3','سورة فصلت')"
+      >
+        <h3>سورة فصلت</h3>
+        <p>مدة: 15:22 دقيقة</p>
+      </div>
+
+      <div
+        class="card"
+        onclick="playAudio('https://server7.mp3quran.net/s_gmd/042.mp3','سورة الشورى')"
+      >
+        <h3>سورة الشورى</h3>
+        <p>مدة: 15:29 دقيقة</p>
+      </div>
+    </div>
+
+    <div class="player-container">
+      <audio id="quranPlayer" class="plyr" controls></audio>
+    </div>
+    <script src="https://cdn.plyr.io/3.7.8/plyr.polyfilled.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>الشيخ ماهر المعيقلي</title>
+    <link rel="stylesheet" href="https://cdn.plyr.io/3.7.8/plyr.css" />
+    <link rel="stylesheet" href="Stylem.css" />
+  </head>
+  <body>
+    <div class="header">
+      <img src="./img/5ea456ac29e2e.jpg" alt="ماهر المعيقلي" />
+      <div class="header-info">
+        <h1>الشيخ ماهر المعيقلي</h1>
+        <p>
+          إمام وخطيب المسجد الحرام بمكة المكرمة، يتميز بصوت خاشع مؤثر في تلاوة
+          القرآن الكريم.
+        </p>
+      </div>
+    </div>
+
+    <div class="cards">
+      <div
+        class="card"
+        onclick="playAudio('https://server12.mp3quran.net/maher/022.mp3','سورة الحج')"
+      >
+        <h3>سورة الحج</h3>
+        <p>مدة: 21:41 دقيقة</p>
+      </div>
+
+      <div
+        class="card"
+        onclick="playAudio('https://server12.mp3quran.net/maher/023.mp3','سورة المؤمنون')"
+      >
+        <h3>سورة المؤمنون</h3>
+        <p>مدة: 17:36 دقيقة</p>
+      </div>
+
+      <div
+        class="card"
+        onclick="playAudio('https://server12.mp3quran.net/maher/024.mp3','سورة النور')"
+      >
+        <h3>سورة النور</h3>
+        <p>مدة: 23:24 دقيقة</p>
+      </div>
+
+      <div
+        class="card"
+        onclick="playAudio('https://server12.mp3quran.net/maher/025.mp3','سورة الفرقان')"
+      >
+        <h3>سورة الفرقان</h3>
+        <p>مدة: 14:13 دقيقة</p>
+      </div>
+
+      <div
+        class="card"
+        onclick="playAudio('https://server12.mp3quran.net/maher/026.mp3','سورة الشعراء')"
+      >
+        <h3>سورة الشعراء</h3>
+        <p>مدة: 21:27 دقيقة</p>
+      </div>
+
+      <div
+        class="card"
+        onclick="playAudio('https://server12.mp3quran.net/maher/027.mp3','سورة النمل')"
+      >
+        <h3>سورة النمل</h3>
+        <p>مدة: 17:03 دقيقة</p>
+      </div>
+
+      <div
+        class="card"
+        onclick="playAudio('https://server12.mp3quran.net/maher/028.mp3','سورة القصص')"
+      >
+        <h3>سورة القصص</h3>
+        <p>مدة: 21:51 دقيقة</p>
+      </div>
+    </div>
+
+    <div class="player-container">
+      <audio id="quranPlayer" class="plyr" controls></audio>
+    </div>
+    <script src="https://cdn.plyr.io/3.7.8/plyr.polyfilled.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>

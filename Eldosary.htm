@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>الشيخ ياسر الدوسري</title>
+    <link rel="stylesheet" href="https://cdn.plyr.io/3.7.8/plyr.css" />
+    <link rel="stylesheet" href="Stylem.css" />
+  </head>
+  <body>
+    <div class="header">
+      <img src="./img/yasser-al-dosary.jpg" alt="ياسر الدوسري" />
+      <div class="header-info">
+        <h1>الشيخ ياسر الدوسري</h1>
+        <p>
+          إمام وخطيب المسجد الحرام بمكة المكرمة، يتميز بصوت مؤثر وأسلوب خاشع في
+          تلاوة القرآن الكريم.
+        </p>
+      </div>
+    </div>
+
+    <div class="cards">
+      <div
+        class="card"
+        onclick="playAudio('https://server11.mp3quran.net/yasser/008.mp3','سورة الأنفال')"
+      >
+        <h3>سورة الأنفال</h3>
+        <p>مدة: 25:43 دقيقة</p>
+      </div>
+
+      <div
+        class="card"
+        onclick="playAudio('https://server11.mp3quran.net/yasser/009.mp3','سورة التوبة')"
+      >
+        <h3>سورة التوبة</h3>
+        <p>مدة: 52:01 دقيقة</p>
+      </div>
+
+      <div
+        class="card"
+        onclick="playAudio('https://server11.mp3quran.net/yasser/010.mp3','سورة يونس')"
+      >
+        <h3>سورة يونس</h3>
+        <p>مدة: 36:14 دقيقة</p>
+      </div>
+
+      <div
+        class="card"
+        onclick="playAudio('https://server11.mp3quran.net/yasser/011.mp3','سورة هود')"
+      >
+        <h3>سورة هود</h3>
+        <p>مدة: 39:15 دقيقة</p>
+      </div>
+
+      <div
+        class="card"
+        onclick="playAudio('https://server11.mp3quran.net/yasser/012.mp3','سورة يوسف')"
+      >
+        <h3>سورة يوسف</h3>
+        <p>مدة: 35:27 دقيقة</p>
+      </div>
+
+      <div
+        class="card"
+        onclick="playAudio('https://server11.mp3quran.net/yasser/013.mp3','سورة الرعد')"
+      >
+        <h3>سورة الرعد</h3>
+        <p>مدة: 16:07 دقيقة</p>
+      </div>
+
+      <div
+        class="card"
+        onclick="playAudio('https://server11.mp3quran.net/yasser/014.mp3','سورة إبراهيم')"
+      >
+        <h3>سورة إبراهيم</h3>
+        <p>مدة: 18:05 دقيقة</p>
+      </div>
+    </div>
+
+    <div class="player-container">
+      <audio id="quranPlayer" class="plyr" controls></audio>
+    </div>
+    <script src="https://cdn.plyr.io/3.7.8/plyr.polyfilled.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>

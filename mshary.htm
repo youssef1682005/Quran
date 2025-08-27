@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>الشيخ مشاري راشد العفاسي</title>
+    <link rel="stylesheet" href="https://cdn.plyr.io/3.7.8/plyr.css" />
+    <link rel="stylesheet" href="Stylem.css" />
+  </head>
+  <body>
+    <div class="header">
+      <img
+        src="./img/4ae1ce349654669e7404a2095111afa1.jpg"
+        alt="مشاري راشد العفاسي"
+      />
+      <div class="header-info">
+        <h1>الشيخ مشاري راشد العفاسي</h1>
+        <p>
+          قارئ كويتي شهير يتميز بصوت خاشع وأسلوب مؤثر في تلاوة القرآن الكريم.
+        </p>
+      </div>
+    </div>
+
+    <div class="cards">
+  <div class="card" onclick="playAudio('https://server8.mp3quran.net/afs/001.mp3','سورة الفاتحة')">
+   <h3>سورة الفاتحة</h3>
+   <p>مدة: 00:53 ثانية</p>
+  </div>
+
+  <div class="card" onclick="playAudio('https://server8.mp3quran.net/afs/002.mp3','سورة البقرة')">
+    <h3>سورة البقرة</h3>
+    <p>مدة: 2:06:15 ساعة</p>
+  </div>
+  <div class="card" onclick="playAudio('https://server8.mp3quran.net/afs/003.mp3','سورة آل عمران')">
+    <h3>سورة آل عمران</h3>
+    <p>مدة: 1:18:45 ساعة</p>
+  </div>
+  <div class="card" onclick="playAudio('https://server8.mp3quran.net/afs/004.mp3','سورة النساء')">
+    <h3>سورة النساء</h3>
+    <p>مدة: 1:19:57 ساعة</p>
+  </div>
+  <div class="card" onclick="playAudio('https://server8.mp3quran.net/afs/005.mp3','سورة المائدة')">
+    <h3>سورة المائدة</h3>
+    <p>مدة: 1:03:01 ساعة</p>
+  </div>
+  <div class="card" onclick="playAudio('https://server8.mp3quran.net/afs/006.mp3','سورة الأنعام')">
+    <h3>سورة الأنعام</h3>
+    <p>مدة: 1:12:29 ساعة</p>
+  </div>
+  <div class="card" onclick="playAudio('https://server8.mp3quran.net/afs/007.mp3','سورة الأعراف')">
+    <h3>سورة الأعراف</h3>
+    <p>مدة: 1:23:14 ساعة</p>
+  </div>
+    <div class="player-container">
+      <audio id="quranPlayer" class="plyr" controls></audio>
+    </div>
+    <script src="https://cdn.plyr.io/3.7.8/plyr.polyfilled.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>

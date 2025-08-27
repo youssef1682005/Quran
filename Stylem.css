@@ -1,0 +1,69 @@
+body {
+  margin: 0;
+  font-family: "Cairo", sans-serif;
+  background: #121212;
+  color: #fff;
+}
+
+.header {
+  background: linear-gradient(135deg, #1db954, #121212);
+  padding: 40px 20px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+.header img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.5);
+}
+.header-info h1 {
+  margin: 0;
+  font-size: 32px;
+}
+.header-info p {
+  margin: 10px 0 0;
+  color: #ddd;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 20px;
+  padding: 30px;
+}
+.card {
+  background: #181818;
+  padding: 20px;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.card:hover {
+  background: #282828;
+}
+.card h3 {
+  margin: 0 0 10px;
+  font-size: 20px;
+}
+.card p {
+  margin: 0;
+  color: #aaa;
+  font-size: 14px;
+}
+
+.player-container {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: #181818;
+  padding: 10px 20px;
+  border-top: 1px solid #333;
+  width: 100%;
+}
+.player-container audio {
+  width: 100%;
+}

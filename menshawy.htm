@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>الشيخ محمد صديق المنشاوي</title>
+    <link rel="stylesheet" href="https://cdn.plyr.io/3.7.8/plyr.css" />
+    <link rel="stylesheet" href="Stylem.css" />
+  </head>
+  <body>
+    <div class="header">
+      <img
+        src="./img/Muhammad_Siddiq_Al-Minshawi.jpg"
+        alt="محمد صديق المنشاوي"
+      />
+      <div class="header-info">
+        <h1>الشيخ محمد صديق المنشاوي</h1>
+        <p>
+          من أعلام التلاوة في مصر والعالم الإسلامي، يتميز بصوت خاشع مؤثر يدخل
+          القلوب بخشوع.
+        </p>
+      </div>
+    </div>
+
+    <div class="cards">
+      <div
+        class="card"
+        onclick="playAudio('https://server10.mp3quran.net/minsh/029.mp3','سورة العنكبوت')"
+      >
+        <h3>سورة العنكبوت</h3>
+        <p>مدة: 20:03 دقيقة</p>
+      </div>
+
+      <div
+        class="card"
+        onclick="playAudio('https://server10.mp3quran.net/minsh/030.mp3','سورة الروم')"
+      >
+        <h3>سورة الروم</h3>
+        <p>مدة: 16:42 دقيقة</p>
+      </div>
+
+      <div
+        class="card"
+        onclick="playAudio('https://server10.mp3quran.net/minsh/031.mp3','سورة لقمان')"
+      >
+        <h3>سورة لقمان</h3>
+        <p>مدة: 10:14 دقيقة</p>
+      </div>
+
+      <div
+        class="card"
+        onclick="playAudio('https://server10.mp3quran.net/minsh/032.mp3','سورة السجدة')"
+      >
+        <h3>سورة السجدة</h3>
+        <p>مدة: 7:11 دقيقة</p>
+      </div>
+
+      <div
+        class="card"
+        onclick="playAudio('https://server10.mp3quran.net/minsh/033.mp3','سورة الأحزاب')"
+      >
+        <h3>سورة الأحزاب</h3>
+        <p>مدة: 26:29 دقيقة</p>
+      </div>
+
+      <div
+        class="card"
+        onclick="playAudio('https://server10.mp3quran.net/minsh/034.mp3','سورة سبأ')"
+      >
+        <h3>سورة سبأ</h3>
+        <p>مدة: 17:18 دقيقة</p>
+      </div>
+
+      <div
+        class="card"
+        onclick="playAudio('https://server10.mp3quran.net/minsh/035.mp3','سورة فاطر')"
+      >
+        <h3>سورة فاطر</h3>
+        <p>مدة: 16:19 دقيقة</p>
+      </div>
+    </div>
+
+    <div class="player-container">
+      <audio id="quranPlayer" class="plyr" controls></audio>
+    </div>
+    <script src="https://cdn.plyr.io/3.7.8/plyr.polyfilled.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
